@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANELA'S BAKERY</title>
+    <link rel="icon" type="image/png" href="assets 2/Grey and White Aesthetic Initials Logo Design.jpg">
+
+   <style>
+    .product {
+      position: relative;
+      display: inline-block;
+      width: 320px;
+      font-family: Arial, sans-serif;
+    }
+
+    .product img {
+      width: 100%;
+      display: block;
+      border-radius: 10px;
+    }
+
+    .overlay-text {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+      text-align: center;
+      padding: 12px;
+      font-size: 1.1rem;
+      border-radius: 0 0 10px 10px;
+      z-index: 10;
+    }
+  <style>
+  .product-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  justify-content: center; /* centers the grid */
+  margin: 40px auto; /* centers the whole block */
+  max-width: 1100px; /* keeps it from stretching too wide */
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .product-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .product-container {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+  <style>
+  .subscribe-section {
+  background-color: #fff8f0;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 12px;
+  margin: 40px auto;
+  width: 80%;
+  max-width: 600px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.subscribe-section h2 {
+  color: #d2691e; /* bakery warm color */
+  margin-bottom: 10px;
+}
+
+.subscribe-section p {
+  color: #555;
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+}
+
+.subscribe-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.subscribe-form input {
+  width: 80%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.subscribe-form button {
+  background-color: #d2691e;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.subscribe-form button:hover {
+  background-color: #b85c18;
+}
+</style>
+<style>
+.contact-card {
+  background-color: #fff8f0;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 12px;
+  margin: 40px auto;
+  width: 80%;
+  max-width: 700px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.contact-card h2 {
+  color: #d2691e;
+  margin-bottom: 10px;
+}
+
+.contact-card p {
+  color: #555;
+  margin-bottom: 15px;
+  font-size: 1rem;
+}
+
+.contact-info {
+  margin-bottom: 25px;
+  text-align: left;
+  display: inline-block;
+}
+
+.contact-info p {
+  margin: 6px 0;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 80%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.contact-form button {
+  background-color: #d2691e;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #b85c18;
+}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+<style>
+    h1 {
+  text-align: center;
+  font-family: 'Dancing Script', cursive;
+  color: #B8860B; /* warm bakery color */
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.1);
+  font-size: 3.5rem;
+  margin-top: 20px;
+}
+.tagline {
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.4rem;
+    color: #4E342E;
+    margin-top: 10px;
+    letter-spacing: 0.5px;
+    font-style: italic;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.1);
+  }
+p {
+  font-size: 1.2rem;              /* slightly larger than default */
+  line-height: 1.7;               /* gives your text room to breathe */
+  color: #4E342E;                 /* a soft, cozy chocolate brown */
+  font-family: 'Poppins', sans-serif; /* clean and modern look */
+  text-align: center;             /* optional: keeps things neat if your content is short */
+  margin: 15px 0;                 /* adds space between paragraphs */
+}
+h2 {
+  text-align: center;
+  color: #eb78c1; /* warm caramel color */
+  font-family: 'Poppins', sans-serif;
+  font-size: 2rem;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #f3c4a3; /* soft cream underline */
+  margin: 0 auto;
+  padding-bottom: 5px;
+   width: fit-content; /* makes underline just as wide as text */
+}
+
+
+</style>
+<style>
+  body {
+    background-image: url("assets 2/download (9).jpg"); /* path to your image */
+    background-size: cover; /* makes the image fill the whole page */
+    background-position: center; /* centers the image */
+    background-repeat: no-repeat; /* prevents it from repeating */
+    font-family: Arial, sans-serif; /* optional */
+  }
+</style>
+<style>
+  .bakers-blog {
+    max-width: 800px;
+    margin: 60px auto;
+    background-color: rgba(255, 250, 240, 0.9); /* soft warm background */
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    font-family: 'Georgia', serif;
+    text-align: center;
+  }
+
+  .bakers-blog h2 {
+    font-family: 'Great Vibes', cursive;
+    color: #dc77b0;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+  }
+
+  .bakers-blog p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #4b3832;
+    padding: 0 10px;
+  }
+  .product-container {
+  display: flex;
+  flex-wrap: wrap; /* allows them to go to next line */
+  justify-content: center; /* centers the whole group horizontally */
+  gap: 25px; /* adds space between items */
+  margin: 40px auto; /* adds space around the section */
+  max-width: 1300px; /* prevents images from stretching too wide */
+}
+.title-bar {
+  background-image: url("assets 2/❄️.jpg"); /* replace with your image path */
+  background-size: cover; /* fills the whole bar */
+  background-position: center; /* centers the image */
+  background-repeat: no-repeat;
+  padding: 40px 0; /* adds height to the bar */
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  margin-bottom: 30px;
+}
+
+.title-bar h1 {
+  font-family: 'Great Vibes', cursive; /* your pretty font */
+  font-size: 3rem;
+  color: white; /* stands out on the photo */
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.4); /* makes text readable */
+  margin: 0;
+}
+
+
+</style>
+
+
+</head>
+<body>
+    <div class="title-bar">
+  <h1>WELCOME TO ANELA'S BAKERY</h1>
+</div>
+
+    <p class="tagline">Baked fresh every day, crafted with love in every bite.</p>
+    <section class="bakers-blog">
+  <h2>ANELA'S WORLD: THE ART OF BAKING</h2>
+  <p>
+    Baking is more than just a process — it’s an art expressed through food. 
+    Each creation is made with love, patience, and care. For me, baking isn’t 
+    just about mixing ingredients; it’s about crafting moments of joy in every bite. 
+    It’s my passion, my peace, and my way of bringing smiles to the world.
+  </p>
+</section>
+    <h2>OUR PRODUCTS</h2>
+    <div class="product-container">
+<div class="product">
+  <img src="assets 2/Thick & Chewy Chocolate Chip Cookies - Irresistible Comfort Treat.jpg" alt="Cookies">
+  <div class="overlay-text">Cookies</div>
+</div>
+<div class="product">
+  <img src="assets 2/download (3).jpg" alt="Cakes">
+  <div class="overlay-text">Cakes</div>
+</div>
+<div class="product">
+  <img src="assets 2/Irresistible Cinnamon Rolls with Cream Cheese Frosting.jpg" alt="Cinnamon rolls">
+  <div class="overlay-text">Cinnamon rolls</div>
+  </div>
+  <div class="product">
+<img src="assets 2/Easy White Bread Recipe – Soft and Fluffy Bakery Style.jpg" alt="Bread">
+<div class="overlay-text">Bread</div>
+</div>
+<div class="product">
+<img src="assets 2/Easy Overnight Sourdough Bread.jpg" alt="Sourdough bread">
+<div class="overlay-text">Sourdough</div>
+</div>
+<div class="product">   
+<img src="assets 2/Salted Caramel Tart Recipe.jpg" alt="Tart">
+<div class="overlay-text">Tarts</div>
+</div>
+<div class="product">
+<img src="assets 2/download (4).jpg" alt="Doughnuts">
+<div class="overlay-text">Doughnuts</div>    
+</div>
+<div class="product">
+<img src="assets 2/Easy Chocolate Brownies - best ever, super fudgy!.jpg" alt="Brownies">
+<div class="overlay-text">Brownies</div>
+</div>
+</div> 
+<br><br><br>
+
+
+<h2>DRINKS</h2>
+<br><br><br>
+<div class="product-container">
+<div class="product">
+<img src="assets 2/Whipped Dalgona Coffee 😍.jpg" alt="Latte">
+<div class="overlay-text">Latte</div>
+</div>
+<div class="product">
+<img src="assets 2/Authentic Masala Chai Recipe - Spiced Indian Milk Tea.jpg" alt="Chai">
+<div class="overlay-text">Chai Tea</div>
+</div>
+<div class="product">
+<img src="assets 2/download (5).jpg" alt="Coffee">
+<div class="overlay-text">Coffee</div>
+</div>
+<div class="product">
+<img src="assets 2/Matcha latte.jpg" alt="Matcha latte">
+<div class="overlay-text">Matcha</div>
+</div>
+<div class="product">
+<img src="assets 2/Watermelon Smoothie - The Delicious plate.jpg" alt="Smoothie">
+<div class="overlay-text">Smoothies</div>
+</div>
+<div class="product">
+<img src="assets 2/3-Ingredient Coffee Milkshake.jpg" alt="Milkshake">
+<div class="overlay-text">Milkshake</div>
+</div>
+<div class="product">
+<img src="assets 2/The Best Vegan Hot Chocolate.jpg" alt="Hot chocolate">
+<div class="overlay-text">Hot chocolate</div>
+</div>
+<div class="product">
+<img src="assets 2/Strawberry Boba Tea - Homemade Milk Tea!.jpg" alt="Boba tea">
+<div class="overlay-text">Boba</div>
+</div>
+</div>
+<div class="subscribe-section">
+  <h2>Subscribe Now!</h2>
+  <p>Stay up to date with our latest products and offers.</p>
+
+  <form class="subscribe-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Email" required>
+    <button type="submit">Subscribe</button>
+  </form>
+</div>
+<div class="contact-card">
+  <h2>Contact Us for Orders</h2>
+  <p>We’d love to bake something special for you! Reach out to place your order or ask any questions.</p>
+
+  <div class="contact-info">
+    <p><strong>📞 Phone:</strong> +254 712 345 678</p>
+    <p><strong>📧 Email:</strong> orders@anela'sbakery.com</p>
+    <p><strong>📍 Location:</strong> Nairobi, Kenya</p>
+  </div>
+
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message or Order Details" rows="4" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</div>
+
+</body>
+</html>
